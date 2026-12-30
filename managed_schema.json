@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "locked": { "title": "Employees cannot change settings or turn Sitr off", "type": "boolean" },
+    "level": { "title": "Masking level: 1 basic, 2 balanced, 3 strict", "type": "integer" },
+    "context": { "title": "Warn when the text looks confidential from its meaning (Scorpion classifier)", "type": "boolean" },
+    "allowOverride": { "title": "Employees may send flagged text as is (never applies to passwords, accounts or blocked terms)", "type": "boolean" },
+    "files": { "title": "Check or warn about file uploads", "type": "boolean" },
+    "maskTerms": { "title": "Terms to mask", "type": "array", "items": { "type": "string" } },
+    "blockTerms": { "title": "Terms that stop the message", "type": "array", "items": { "type": "string" } }
+  }
+}

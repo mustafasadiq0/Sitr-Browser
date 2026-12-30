@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "build": "esbuild pm.js ql.js --bundle --outdir=out --charset=utf8" },
+  "dependencies": { "esbuild": "^0.25.0", "prosemirror-commands": "^1.7.0", "prosemirror-keymap": "^1.2.0", "prosemirror-schema-basic": "^1.2.0", "prosemirror-state": "^1.4.0", "prosemirror-view": "^1.38.0", "quill": "^2.0.0" }
+}

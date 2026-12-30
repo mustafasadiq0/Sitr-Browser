@@ -1,0 +1,11 @@
+Sitr for Browser
+Copyright 2026 Mustafa S. Aljumaily and Nawar S. Alseelawi
+
+src/scorpion.js and src/model.js are derived from Scorpion
+(https://github.com/nawaralseelawi/scorpion), Copyright 2026 Nawar S. Alseelawi
+and Mustafa S. Aljumaily, Apache License 2.0. Changes: ported from Python to
+JavaScript, and model weights quantized to 16-bit integers.
+
+src/engine.js is derived from Sitr (https://github.com/mustafasadiq0/Sitr),
+Copyright 2026 Mustafa S. Aljumaily, MIT License. Changes: bounded patterns that
+could freeze the page, and tokens that stay the same within a browser tab.

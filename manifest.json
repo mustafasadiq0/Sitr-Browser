@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "ستر للمتصفح | Sitr for Browser",
+  "short_name": "ستر",
+  "version": "0.2.0",
+  "description": "يكشف البيانات الحساسة ويخفيها محلياً قبل إرسالها إلى ChatGPT وClaude وGemini. عربي وعراقي وعربيزي وإنكليزي.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage"],
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "ستر", "default_icon": { "16": "icons/16.png", "32": "icons/32.png" } },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "background": { "service_worker": "src/background.js" },
+  "storage": { "managed_schema": "managed_schema.json" },
+  "content_scripts": [{
+    "matches": ["https://chatgpt.com/*", "https://chat.openai.com/*", "https://claude.ai/*", "https://gemini.google.com/*"],
+    "js": ["src/engine.js", "src/model.js", "src/scorpion.js", "src/policy.js", "src/files.js", "src/content.js"],
+    "run_at": "document_start"
+  }],
+  "content_security_policy": { "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'" }
+}

@@ -1,0 +1,18 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>إعدادات ستر</title><link rel="stylesheet" href="ui.css"></head><body class="opt">
+<header><img src="icons/128.png" alt=""><h1>إعدادات ستر</h1></header>
+<p id="locked" class="warn" hidden>هذه الإعدادات محددة من قسم تقنية المعلومات ولا يمكن تغييرها هنا.</p>
+<h2>درجة الإخفاء</h2>
+<label class="ch"><input type="radio" name="level" value="1"><span>أساسية<span>كلمات المرور والحسابات والهويات والهواتف والبريد</span></span></label>
+<label class="ch"><input type="radio" name="level" value="2"><span>متوازنة<span>تضيف الأسماء والعناوين والشبكة والآبار والعقود والكتب الرسمية والمبالغ والإنتاج</span></span></label>
+<label class="ch"><input type="radio" name="level" value="3"><span>صارمة<span>تضيف التواريخ والحقول والشركات ورموز المعدات والروابط</span></span></label>
+<h2>الفحص</h2>
+<label class="ch"><input type="checkbox" id="context"><span>التنبيه عندما يبدو المعنى سرياً<span>مصنّف العقرب. يعمل داخل المتصفح وقد يخطئ، لذلك ينبّه ولا يمنع.</span></span></label>
+<label class="ch"><input type="checkbox" id="files"><span>فحص الملفات قبل رفعها<span>يقرأ النصوص وملفات Word وExcel وPowerPoint. يطلب تأكيدك على الصور وPDF لأنه لا يقرؤها.</span></span></label>
+<label class="ch"><input type="checkbox" id="allowOverride"><span>السماح بالإرسال كما هو بعد التنبيه<span>لا يشمل كلمات المرور والحسابات المصرفية والعبارات الممنوعة</span></span></label>
+<h2><label for="maskTerms">كلمات تُخفى دائماً</label></h2><p class="hint">كلمة أو عبارة في كل سطر، مثل أسماء المشاريع والأنظمة.</p><textarea id="maskTerms"></textarea>
+<h2><label for="blockTerms">عبارات تمنع الإرسال</label></h2><p class="hint">إذا ظهرت في النص، لا يُرسل حتى بعد الإخفاء.</p><textarea id="blockTerms"></textarea>
+<h2><label for="allowTerms">كلمات لا تُخفى</label></h2><p class="hint">لما يخطئ ستر فيه كثيراً.</p><textarea id="allowTerms"></textarea>
+<div class="row"><button class="go" id="save">حفظ</button><span id="ok" role="status" class="hint"></span></div>
+<h2>الإحصاءات</h2><p class="hint">آخر 90 يوماً على هذا المتصفح. أعداد فقط، دون أي نص.</p><table id="stats"></table>
+<div class="row"><button id="csv">تنزيل CSV</button><button id="wipe">تصفير</button></div>
+<script src="src/engine.js"></script><script src="src/policy.js"></script><script src="options.js"></script></body></html>

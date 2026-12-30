@@ -1,0 +1,8 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>ستر</title><link rel="stylesheet" href="ui.css"></head><body class="pop">
+<header><img src="icons/128.png" alt=""><div><h1>ستر</h1><div class="hint" id="state"></div></div><button id="power"></button></header>
+<label for="t" class="hint">اكتب نصاً أو الصقه لإخفاء ما فيه، أو الصق جواباً فيه رموز لاستعادتها.</label>
+<textarea id="t"></textarea>
+<div class="row"><button class="go" id="mask">أخفِ</button><button id="rest">استعد</button><button id="copy" hidden>نسخ الناتج</button></div>
+<div id="warn" class="warn" hidden></div><div id="out" class="out" hidden aria-live="polite"></div>
+<div class="row"><button id="opts">الإعدادات والإحصاءات</button></div>
+<script src="src/engine.js"></script><script src="src/model.js"></script><script src="src/scorpion.js"></script><script src="src/policy.js"></script><script src="popup.js"></script></body></html>
